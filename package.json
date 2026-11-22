@@ -1,26 +1,15 @@
 {
   "name": "glialink",
-  "version": "0.1.0",
   "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
-  "dependencies": {
-    "next": "16.4.6",
-    "papaparse": "^5.7.1",
-    "react": "19.3.0",
-    "react-dom": "19.3.0"
-  },
-  "devDependencies": {
-    "@types/node": "^20",
-    "@types/papaparse": "^5.5.2",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "16.4.6",
-    "typescript": "^5"
+    "dev": "npm run dev --workspace=frontend",
+    "worker": "npm run worker --workspace=backend",
+    "build": "npm run build --workspace=frontend",
+    "lint": "npm exec --workspace=frontend -- eslint .",
+    "typecheck": "npm exec --workspace=frontend -- tsc --noEmit"
   }
 }
