@@ -124,7 +124,7 @@ export function ResearcherUpload() {
         <div>
           <h2 id="upload-heading">Upload researchers</h2>
           <p className="muted">
-            Include full_name and institution. Custom sources are optional.
+            Include full_name and institution, custom sources are optional
           </p>
         </div>
 

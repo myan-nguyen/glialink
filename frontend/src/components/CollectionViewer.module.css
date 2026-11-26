@@ -43,16 +43,12 @@
 
 .researchers,
 .claims,
-.sources,
-.publications {
+.sources {
+  display: grid;
+  gap: 16px;
   margin: 0;
   padding: 0;
   list-style: none;
-}
-
-.researchers {
-  display: grid;
-  gap: 8px;
 }
 
 .researcher {
@@ -100,18 +96,8 @@
   background: var(--brand-tint);
 }
 
-.claims,
-.sources,
-.publications {
-  display: grid;
-  gap: 20px;
-}
-
-.claims details {
-  margin-top: 10px;
-}
-
 .details summary {
+  margin-block: 10px;
   color: var(--brand);
   cursor: pointer;
 }
@@ -131,10 +117,6 @@
 
 .details tbody th {
   min-width: 150px;
-}
-
-.publications {
-  margin-top: 16px;
 }
 
 @media (max-width: 850px) {
